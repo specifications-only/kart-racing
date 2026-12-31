@@ -1,0 +1,3 @@
+# Curve sampling and road distance
+
+[CatmullRomCurve3](https://github.com/mrdoob/three.js/blob/33f7dedd58bd75e16e468e7c84cd7fa6a70ee888/src/extras/curves/CatmullRomCurve3.js) separates centered differences from nonuniform tangent calculation. The former multiplies a two-neighbor displacement by a tension coefficient. The latter guards very short intervals. [Curve](https://github.com/mrdoob/three.js/blob/33f7dedd58bd75e16e468e7c84cd7fa6a70ee888/src/extras/core/Curve.js) binary searches a cumulative distance table and interpolates within a sample pair. Rebuild the complete table on control or scale change. Never use uniformly spaced parameter values as equally distant countdown markers. A repeated sample or collapsed span needs explicit rejection before division.
